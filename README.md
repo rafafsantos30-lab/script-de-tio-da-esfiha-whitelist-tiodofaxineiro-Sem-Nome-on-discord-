@@ -1,0 +1,1 @@
+# script-de-tio-da-esfiha-whitelist-tiodofaxineiro-Sem-Nome-on-discord-
